@@ -14,12 +14,12 @@ Out of the box, coding agents building incremental games tend to hit six recurri
 
 | Common AI Failure Mode | How `incremental-game` Fixes It |
 | --- | --- |
-| **Polished mini-game ceiling (3 sliders + recolored tiers)** | Enforces structural depth for complete games: a 1-page Depth Blueprint *before* heavy asset/packaging polish, genuine incremental topologies (branching skill webs, world-placed contraptions, interlocking dual loops, or persistent world expansion), and the **Mask-the-Numbers** phase-shift test. |
+| **Polished mini-game ceiling (3 sliders + recolored tiers)** | Enforces structural depth for complete games: a 1-page Depth Blueprint proved in lightweight placeholders *before* heavy sculpting, then graduated into cohesive final art/audio; genuine incremental topologies (branching skill webs, world-placed contraptions, interlocking dual loops, or persistent world expansion); and the **Mask-the-Numbers** phase-shift test. |
 | **Idle-clicker & roguelite-draft drift** | Keeps core verbs active from second 0 and anchors growth in permanent player-directed choices instead of passive AFK loops, roguelite 2/3-choice perk popups, or copy-paste Fever bars. |
 | **Shop bought out in 3 minutes or fake lockstep caps** | Reverse-derives pricing from active playtime beats using real resource flow (multipliers, parallel sum, or bottlenecks), avoids zone-locked lockstep caps, and checks real **build divergence** across playstyles. |
 | **AI softness bias or unfair grind** | Pairs a snappy 15–30 s first hook with archetype-matched resistance (Burst / Tactile Pushback / Logistics Toybox) under one seamless baseline — no unrequested difficulty menus or leaked jargon. |
-| **UI pendulum: F2P clutter ↔ bare text** | Enforces Functional Visibility (*Frontier + 1*), viewport density budgets, 3-layer game instrument anatomy, tabbed/spatial deep UI under tight engine limits, real screenshot benchmarking, and a 6-point pixel self-audit. |
-| **Broken math & fragile saves** | Recomputes derived stats from authoritative base state, prevents conversion arbitrage and `NaN`/int32 overflows across JS/Godot/Unity, and protects versioned atomic saves. |
+| **UI pendulum: F2P clutter ↔ bare text** | Enforces Functional Visibility (*Frontier + 1*), viewport density budgets, 3-layer game instrument anatomy, stable DOM tick updates, tabbed/spatial deep UI under tight engine limits, and a 6-point live visual/motion self-audit covering opening, mid/late phases, pause/endgame, and compact viewports. |
+| **Drifted math & fragile saves** | Drives gameplay, UI previews, and headless checks from live config/formulas, prevents conversion arbitrage and `NaN`/int32 overflows across JS/Godot/Unity, and verifies live mid-progress save-reload safety. |
 
 ---
 
@@ -48,10 +48,10 @@ Designed for minimal always-on context cost (~80 tokens/turn in metadata; refere
 
 | File | Loaded When | Focus |
 | --- | --- | --- |
-| [SKILL.md](./SKILL.md) | Triggered (~1,486 tokens) | Core boundaries, instruction hierarchy, scope routing, 6 principles, verification bar |
-| [references/ideation-and-psychology.md](./references/ideation-and-psychology.md) | Ideation, loop & depth architecture | Concept pillars, 4 active archetypes, 4 structural depth architectures, Depth-Before-Chrome, world-native surprise & anti-gambling-slop |
-| [references/economy-and-pacing.md](./references/economy-and-pacing.md) | Economy & balance tuning | Reverse-derived pricing, compounding & pipeline math, anti-treadmill sawtooth waves, build divergence & cross-engine precision |
-| [references/game-ui-and-craft.md](./references/game-ui-and-craft.md) | UI, game feel, saves & QA | Functional visibility, HUD density budgets, deep UI under tight budgets, 3-layer instruments, 6-point pixel audit, Web/Godot/Unity portability |
+| [SKILL.md](./SKILL.md) | Triggered (~1,618 tokens) | Core boundaries, instruction hierarchy, scope routing, 6 principles, verification bar |
+| [references/ideation-and-psychology.md](./references/ideation-and-psychology.md) | Ideation, loop & depth architecture | Concept pillars, 4 active archetypes, 4 structural depth architectures, two-stage Depth-Before-Chrome graduation, world-native surprise & anti-gambling-slop |
+| [references/economy-and-pacing.md](./references/economy-and-pacing.md) | Economy & balance tuning | Reverse-derived pricing, compounding & pipeline math, anti-treadmill sawtooth waves, single-source-of-truth parity, build divergence & cross-engine precision |
+| [references/game-ui-and-craft.md](./references/game-ui-and-craft.md) | UI, game feel, saves & QA | Functional visibility, HUD density budgets, deep UI under tight budgets, 3-layer instruments, 6-point live visual/motion audit, Web/Godot/Unity portability & reload QA |
 
 *`README*.md` and `cover.webp` are human storefront files stripped automatically during agent staging (0 tokens).*
 
